@@ -10,6 +10,7 @@
     "import": "node scripts/import-products.mjs"
   },
   "dependencies": {
+    "ai": "^7.0.30",
     "clsx": "^2.1.1",
     "drizzle-orm": "^0.45.2",
     "html-to-image": "^1.11.13",
